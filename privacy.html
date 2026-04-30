@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>状态盲盒隐私政策 | StatusBox Privacy Policy</title>
+  <meta name="description" content="状态盲盒（StatusBox）隐私政策与用户协议，中英文版本。">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7f9;
+      --panel: #ffffff;
+      --text: #20242a;
+      --muted: #667085;
+      --line: #d9dee7;
+      --primary: #1264d8;
+      --primary-ink: #ffffff;
+      --soft: #eef5ff;
+      --soft-border: #c9ddff;
+      --shadow: 0 18px 48px rgba(20, 29, 46, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 32px 18px 56px;
+    }
+
+    header {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      padding: 28px;
+    }
+
+    .topline {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 20px;
+    }
+
+    .brand {
+      min-width: 0;
+    }
+
+    .eyebrow {
+      margin: 0 0 6px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    .summary {
+      max-width: 760px;
+      margin: 16px 0 0;
+      color: #3d4652;
+      font-size: 16px;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: flex-end;
+    }
+
+    .segmented {
+      display: inline-flex;
+      padding: 4px;
+      gap: 4px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #f9fafb;
+    }
+
+    button {
+      appearance: none;
+      border: 0;
+      border-radius: 6px;
+      background: transparent;
+      color: #303846;
+      cursor: pointer;
+      font: inherit;
+      font-size: 14px;
+      min-height: 36px;
+      padding: 6px 12px;
+      white-space: nowrap;
+    }
+
+    button[aria-pressed="true"] {
+      background: var(--primary);
+      color: var(--primary-ink);
+      box-shadow: 0 4px 12px rgba(18, 100, 216, 0.2);
+    }
+
+    .notice {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .notice div {
+      border: 1px solid var(--soft-border);
+      border-radius: 8px;
+      background: var(--soft);
+      padding: 14px;
+      min-width: 0;
+    }
+
+    .notice strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 15px;
+    }
+
+    .notice span {
+      color: #405168;
+      font-size: 14px;
+    }
+
+    main {
+      margin-top: 20px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      padding: 28px;
+    }
+
+    .doc {
+      display: none;
+    }
+
+    .doc.active {
+      display: block;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 22px;
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+
+    h2:first-child {
+      margin-top: 0;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 18px;
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    ul,
+    ol {
+      margin: 8px 0 14px;
+      padding-left: 24px;
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin: 16px 0 20px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .meta li {
+      margin: 0;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px;
+      background: #fbfcfe;
+    }
+
+    .meta strong {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        padding: 14px 12px 32px;
+      }
+
+      header,
+      main {
+        padding: 18px;
+      }
+
+      .topline {
+        display: block;
+      }
+
+      .controls {
+        justify-content: flex-start;
+        margin-top: 18px;
+      }
+
+      .notice,
+      .meta {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body data-lang="zh" data-doc="privacy">
+  <div class="page">
+    <header>
+      <div class="topline">
+        <div class="brand">
+          <p class="eyebrow" data-i18n-zh="HarmonyOS 应用协议" data-i18n-en="HarmonyOS App Agreements">HarmonyOS 应用协议</p>
+          <h1 data-i18n-zh="状态盲盒隐私政策" data-i18n-en="StatusBox Privacy Policy">状态盲盒隐私政策</h1>
+          <p class="summary" data-i18n-zh="本页面提供状态盲盒的隐私政策与用户协议。当前版本为纯本地应用，不接入网络请求，不上传用户数据，不使用第三方统计、广告或追踪 SDK。" data-i18n-en="This page provides the Privacy Policy and User Agreement for StatusBox. The current version runs locally only, does not make network requests, does not upload user data, and does not use third-party analytics, advertising, or tracking SDKs.">本页面提供状态盲盒的隐私政策与用户协议。当前版本为纯本地应用，不接入网络请求，不上传用户数据，不使用第三方统计、广告或追踪 SDK。</p>
+        </div>
+        <div class="controls" aria-label="Document controls">
+          <div class="segmented" aria-label="Language">
+            <button type="button" data-lang-button="zh" aria-pressed="true">中文</button>
+            <button type="button" data-lang-button="en" aria-pressed="false">English</button>
+          </div>
+          <div class="segmented" aria-label="Document type">
+            <button type="button" data-doc-button="privacy" aria-pressed="true" data-i18n-zh="隐私政策" data-i18n-en="Privacy">隐私政策</button>
+            <button type="button" data-doc-button="agreement" aria-pressed="false" data-i18n-zh="用户协议" data-i18n-en="Agreement">用户协议</button>
+          </div>
+        </div>
+      </div>
+      <div class="notice" aria-label="Key privacy facts">
+        <div>
+          <strong data-i18n-zh="本地存储" data-i18n-en="Local Storage">本地存储</strong>
+          <span data-i18n-zh="数据仅写入当前设备的 HarmonyOS Preferences。" data-i18n-en="Data is written only to HarmonyOS Preferences on the current device.">数据仅写入当前设备的 HarmonyOS Preferences。</span>
+        </div>
+        <div>
+          <strong data-i18n-zh="无敏感权限" data-i18n-en="No Sensitive Permissions">无敏感权限</strong>
+          <span data-i18n-zh="当前版本不申请通讯录、定位、相机、麦克风、相册等敏感权限。" data-i18n-en="The current version does not request contacts, location, camera, microphone, photo, or similar sensitive permissions.">当前版本不申请通讯录、定位、相机、麦克风、相册等敏感权限。</span>
+        </div>
+        <div>
+          <strong data-i18n-zh="联系方式" data-i18n-en="Contact">联系方式</strong>
+          <span><a href="mailto:tomkuku588@gmail.com">tomkuku588@gmail.com</a></span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <article id="privacy-zh" class="doc active" lang="zh-CN">
+        <h2>状态盲盒隐私政策</h2>
+        <ul class="meta">
+          <li><strong>应用名称</strong>状态盲盒（StatusBox）</li>
+          <li><strong>包名</strong>com.xmgod.statusbox</li>
+          <li><strong>适用系统</strong>HarmonyOS 5.0 及之后版本</li>
+          <li><strong>生效日期</strong>2026年4月30日</li>
+          <li><strong>个人信息处理者</strong>状态盲盒开发者</li>
+          <li><strong>联系邮箱</strong><a href="mailto:tomkuku588@gmail.com">tomkuku588@gmail.com</a></li>
+        </ul>
+
+        <h3>一、基本原则</h3>
+        <p>状态盲盒坚持本地优先和最小必要原则。当前版本不接入网络请求，不上传用户数据，不使用第三方统计、广告或追踪 SDK，不提供账号登录、云同步、在线备份或跨设备同步服务。</p>
+
+        <h3>二、我们处理的数据</h3>
+        <p>为提供应用内功能，状态盲盒会在当前设备本地处理以下数据：</p>
+        <ol>
+          <li>状态记录：id、日期、表情、背景、装饰、状态文案，用于首页展示、历史日历回看和桌面卡片展示。</li>
+          <li>行为统计：保存日期、保存时间、使用过的表情、随机点击次数，用于本地成就解锁、人格标签计算和玩法进度展示。</li>
+          <li>成就数据：已解锁成就、解锁时间和进度，用于展示本地成就列表。</li>
+          <li>情绪扭蛋数据：情绪碎片数量、抽取次数、已拥有奖励、已装备奖励，用于本地扭蛋玩法和素材解锁。</li>
+          <li>人格数据：当前人格标签、等级、描述、计算时间和历史变化，用于展示本地人格分析结果。</li>
+          <li>卡片看板数据：卡片类型、创建时间和更新时间，用于保存你的看板卡片列表。</li>
+          <li>显示设置：是否显示装饰、是否启用紧凑模式、截图预览模式等，用于保存你的界面偏好。</li>
+          <li>协议与引导状态：协议版本号、确认时间和新手引导完成状态，用于判断是否需要再次展示协议或引导。</li>
+          <li>桌面卡片标识：系统分配的卡片标识和尺寸，用于在你保存状态后刷新桌面卡片。</li>
+        </ol>
+
+        <h3>三、处理目的与方式</h3>
+        <p>上述数据仅用于提供状态生成、本地保存、历史回看、桌面卡片刷新、成就、扭蛋、人格标签、卡片看板和显示偏好等功能。数据通过 HarmonyOS 本地 Preferences 写入当前设备，不会传输到服务器，也不会被开发者远程访问。</p>
+
+        <h3>四、系统权限</h3>
+        <p>当前版本不申请通讯录、定位、相机、麦克风、相册、蓝牙、日历等敏感权限。若后续版本新增权限，将在本政策中说明权限用途，并在系统授权弹窗中征得你的同意。</p>
+
+        <h3>五、第三方 SDK、共享、转让与公开披露</h3>
+        <p>当前版本不集成第三方统计、广告、支付、社交登录或追踪 SDK，不向任何服务器上传数据，不与第三方共享、转让或公开披露你的本地状态记录和玩法数据。如法律法规或监管要求需要处理相关事项，我们将依法处理并在必要时更新说明。</p>
+
+        <h3>六、数据保存与删除</h3>
+        <p>上述数据会保存在当前设备中，直至你清除应用数据或卸载应用。你可以通过系统设置清除应用数据，或卸载应用来删除本机保存的状态记录、设置、协议确认信息和玩法数据。由于应用不提供云同步，清除或卸载后数据通常无法恢复。</p>
+
+        <h3>七、你的权利</h3>
+        <p>你可以在应用内查看状态记录、成就、扭蛋、人格标签和看板内容，也可以通过系统设置清除应用本地数据。由于当前版本不提供账号系统和服务器存储，我们无法在云端为你查询、导出或恢复数据。如你对本地数据处理有疑问，可以通过本政策载明的邮箱联系我们。</p>
+
+        <h3>八、未成年人保护</h3>
+        <p>本应用面向一般用户提供情绪记录工具，不主动收集未成年人身份信息。未成年人使用本应用前，应在监护人指导下阅读并同意本政策。</p>
+
+        <h3>九、政策更新</h3>
+        <p>如隐私政策发生实质变更，应用会在启动时再次展示协议，并在你同意后继续使用。若后续新增网络请求、账号系统、云同步、支付、广告、第三方 SDK 或敏感权限，本政策将同步更新。</p>
+
+        <h3>十、联系方式</h3>
+        <p>如你对隐私政策或个人信息处理有疑问，可以发送邮件至 <a href="mailto:tomkuku588@gmail.com">tomkuku588@gmail.com</a> 与我们联系。</p>
+      </article>
+
+      <article id="agreement-zh" class="doc" lang="zh-CN">
+        <h2>状态盲盒用户协议</h2>
+        <ul class="meta">
+          <li><strong>应用名称</strong>状态盲盒（StatusBox）</li>
+          <li><strong>包名</strong>com.xmgod.statusbox</li>
+          <li><strong>适用系统</strong>HarmonyOS 5.0 及之后版本</li>
+          <li><strong>生效日期</strong>2026年4月30日</li>
+          <li><strong>开发者</strong>状态盲盒开发者</li>
+          <li><strong>联系邮箱</strong><a href="mailto:tomkuku588@gmail.com">tomkuku588@gmail.com</a></li>
+        </ul>
+
+        <h3>一、协议范围</h3>
+        <p>欢迎使用状态盲盒。状态盲盒是一个纯本地运行的情绪状态生成器，用于生成、保存和回看每日状态卡片。你在点击“同意并继续”前，应完整阅读并理解本协议及《隐私政策》。</p>
+
+        <h3>二、服务内容</h3>
+        <ol>
+          <li>你可以在应用内选择表情、背景、装饰和本地生成的文案，生成今日状态卡片。</li>
+          <li>你可以将状态记录保存到本机本地存储，并在日历页查看最近记录。</li>
+          <li>你可以使用成就、情绪扭蛋、人格标签、卡片看板和桌面卡片等本地功能。</li>
+          <li>桌面卡片仅用于展示本机保存的今日状态，不会主动上传数据。</li>
+        </ol>
+
+        <h3>三、用户行为规范</h3>
+        <p>你应合法、合理地使用本应用，不得利用本应用制作、保存或传播违法违规内容，不得进行破坏应用运行、逆向攻击、恶意篡改数据等行为。</p>
+
+        <h3>四、本地数据与账号说明</h3>
+        <p>状态盲盒不提供账号登录、云同步、在线备份或跨设备同步服务。你保存的状态记录、偏好设置和玩法进度仅保存在当前设备。卸载应用、清除应用数据、系统恢复或设备故障可能导致数据丢失，请自行承担本地数据管理风险。</p>
+
+        <h3>五、付费与网络说明</h3>
+        <p>当前版本不包含在线付费、会员订阅、广告展示、第三方统计或网络请求功能。若后续版本新增相关能力，将在功能上线前更新说明并按系统规则征得你的确认。</p>
+
+        <h3>六、知识产权</h3>
+        <p>应用名称、界面设计、图标、基础素材和程序代码受相关法律保护。你在应用中生成的个人状态内容归你自行使用，但不得以侵犯他人权益或违反法律法规的方式使用。</p>
+
+        <h3>七、服务变更</h3>
+        <p>为优化体验或满足合规要求，本应用可能对功能、界面、协议内容进行更新。协议更新后，应用会在必要时再次提示你阅读并确认。</p>
+
+        <h3>八、免责声明</h3>
+        <p>本应用生成的情绪文案仅用于日常记录和娱乐表达，不构成医学、心理咨询、诊断或治疗建议。如你存在持续情绪困扰，请及时寻求专业帮助。</p>
+
+        <h3>九、联系方式</h3>
+        <p>如你对本协议或应用使用有疑问，可以发送邮件至 <a href="mailto:tomkuku588@gmail.com">tomkuku588@gmail.com</a> 与我们联系。</p>
+      </article>
+
+      <article id="privacy-en" class="doc" lang="en">
+        <h2>StatusBox Privacy Policy</h2>
+        <ul class="meta">
+          <li><strong>App Name</strong>StatusBox</li>
+          <li><strong>Package Name</strong>com.xmgod.statusbox</li>
+          <li><strong>Platform</strong>HarmonyOS 5.0 and later</li>
+          <li><strong>Effective Date</strong>April 30, 2026</li>
+          <li><strong>Personal Information Processor</strong>StatusBox Developer</li>
+          <li><strong>Contact Email</strong><a href="mailto:tomkuku588@gmail.com">tomkuku588@gmail.com</a></li>
+        </ul>
+
+        <h3>1. Basic Principles</h3>
+        <p>StatusBox follows local-first and data-minimization principles. The current version does not make network requests, upload user data, use third-party analytics, advertising, or tracking SDKs, or provide account login, cloud sync, online backup, or cross-device sync services.</p>
+
+        <h3>2. Data We Process</h3>
+        <p>To provide app features, StatusBox processes the following data locally on the current device:</p>
+        <ol>
+          <li>Status records: id, date, emoji, background, decoration, and status text, used for home display, history calendar review, and home-screen card display.</li>
+          <li>Behavior statistics: saved date, saved time, used emojis, and random button click count, used for local achievements, personality label calculation, and gameplay progress display.</li>
+          <li>Achievement data: unlocked achievements, unlock time, and progress, used to display the local achievement list.</li>
+          <li>Mood capsule data: mood shard count, draw count, owned rewards, and equipped rewards, used for local capsule gameplay and material unlocking.</li>
+          <li>Personality data: current personality label, level, description, calculation time, and historical changes, used to display local personality analysis results.</li>
+          <li>Board card data: card type, creation time, and update time, used to save your board card list.</li>
+          <li>Display settings: whether decorations are shown, whether compact mode is enabled, screenshot preview mode, and similar preferences.</li>
+          <li>Agreement and onboarding state: agreement version, confirmation time, and onboarding completion state, used to decide whether the app needs to show agreements or onboarding again.</li>
+          <li>Home-screen card identifiers: system-assigned card identifiers and sizes, used to refresh home-screen cards after you save a status.</li>
+        </ol>
+
+        <h3>3. Purposes and Methods</h3>
+        <p>The data above is used only to provide status generation, local saving, history review, home-screen card refresh, achievements, capsule gameplay, personality labels, board cards, and display preferences. Data is written to HarmonyOS Preferences on the current device. It is not transmitted to servers and cannot be remotely accessed by the developer.</p>
+
+        <h3>4. System Permissions</h3>
+        <p>The current version does not request sensitive permissions such as contacts, location, camera, microphone, photos, Bluetooth, or calendar. If a future version adds permissions, we will explain the purposes in this policy and request your consent through the system permission prompt.</p>
+
+        <h3>5. Third-Party SDKs, Sharing, Transfer, and Public Disclosure</h3>
+        <p>The current version does not integrate third-party analytics, advertising, payment, social login, or tracking SDKs. It does not upload data to any server and does not share, transfer, or publicly disclose your local status records or gameplay data to third parties. If laws, regulations, or regulators require related handling, we will process it lawfully and update this policy where necessary.</p>
+
+        <h3>6. Data Retention and Deletion</h3>
+        <p>The data above is stored on the current device until you clear app data or uninstall the app. You can delete locally stored status records, settings, agreement confirmations, and gameplay data by clearing app data in system settings or uninstalling the app. Because the app does not provide cloud sync, data usually cannot be restored after clearing or uninstalling.</p>
+
+        <h3>7. Your Rights</h3>
+        <p>You can view status records, achievements, capsule data, personality labels, and board content inside the app, and you can clear local app data through system settings. Because the current version does not provide accounts or server storage, we cannot query, export, or restore data for you in the cloud. For questions about local data processing, contact us using the email in this policy.</p>
+
+        <h3>8. Protection of Minors</h3>
+        <p>This app provides an emotion-recording tool for general users and does not actively collect minors' identity information. Minors should read and agree to this policy under guardian guidance before using the app.</p>
+
+        <h3>9. Policy Updates</h3>
+        <p>If this Privacy Policy materially changes, the app will show the agreement again on startup and continue only after you agree. If future versions add network requests, accounts, cloud sync, payment, advertising, third-party SDKs, or sensitive permissions, this policy will be updated accordingly.</p>
+
+        <h3>10. Contact</h3>
+        <p>If you have questions about this Privacy Policy or personal information processing, contact us at <a href="mailto:tomkuku588@gmail.com">tomkuku588@gmail.com</a>.</p>
+      </article>
+
+      <article id="agreement-en" class="doc" lang="en">
+        <h2>StatusBox User Agreement</h2>
+        <ul class="meta">
+          <li><strong>App Name</strong>StatusBox</li>
+          <li><strong>Package Name</strong>com.xmgod.statusbox</li>
+          <li><strong>Platform</strong>HarmonyOS 5.0 and later</li>
+          <li><strong>Effective Date</strong>April 30, 2026</li>
+          <li><strong>Developer</strong>StatusBox Developer</li>
+          <li><strong>Contact Email</strong><a href="mailto:tomkuku588@gmail.com">tomkuku588@gmail.com</a></li>
+        </ul>
+
+        <h3>1. Scope</h3>
+        <p>Welcome to StatusBox. StatusBox is a local emotion status generator used to generate, save, and review daily status cards. Before tapping "Agree and Continue", you should read and understand this User Agreement and the Privacy Policy.</p>
+
+        <h3>2. Services</h3>
+        <ol>
+          <li>You can select emojis, backgrounds, decorations, and locally generated text to create today's status card.</li>
+          <li>You can save status records to local storage on your device and view recent records on the calendar page.</li>
+          <li>You can use local features including achievements, mood capsules, personality labels, board cards, and home-screen cards.</li>
+          <li>Home-screen cards are used only to display today's status saved on the device and will not actively upload data.</li>
+        </ol>
+
+        <h3>3. User Conduct</h3>
+        <p>You should use the app lawfully and reasonably. You may not use the app to create, store, or distribute illegal content, disrupt app operation, perform reverse attacks, or maliciously tamper with data.</p>
+
+        <h3>4. Local Data and Account Notice</h3>
+        <p>StatusBox does not provide account login, cloud sync, online backup, or cross-device sync services. Your saved status records, preferences, and gameplay progress are stored only on the current device. Uninstalling the app, clearing app data, restoring the system, or device failure may cause data loss, and you are responsible for managing local data risk.</p>
+
+        <h3>5. Payment and Network Notice</h3>
+        <p>The current version does not include online payment, membership subscription, advertising, third-party analytics, or network request features. If future versions add these capabilities, we will update the relevant notices before launch and request your confirmation according to system rules.</p>
+
+        <h3>6. Intellectual Property</h3>
+        <p>The app name, interface design, icons, base materials, and program code are protected by applicable laws. Personal status content you generate in the app is for your own use, but you may not use it in ways that infringe others' rights or violate laws and regulations.</p>
+
+        <h3>7. Service Changes</h3>
+        <p>To improve the experience or meet compliance requirements, the app may update features, interfaces, or agreement content. After an agreement update, the app will prompt you to read and confirm again where necessary.</p>
+
+        <h3>8. Disclaimer</h3>
+        <p>Emotion text generated by the app is for daily recording and entertainment expression only. It does not constitute medical, psychological counseling, diagnosis, or treatment advice. If you experience ongoing emotional distress, seek professional help promptly.</p>
+
+        <h3>9. Contact</h3>
+        <p>If you have questions about this User Agreement or app usage, contact us at <a href="mailto:tomkuku588@gmail.com">tomkuku588@gmail.com</a>.</p>
+      </article>
+    </main>
+
+    <footer>
+      <span data-i18n-zh="本页面为状态盲盒 HarmonyOS 上架隐私声明 URL 页面。" data-i18n-en="This page is the privacy statement URL page for StatusBox HarmonyOS distribution.">本页面为状态盲盒 HarmonyOS 上架隐私声明 URL 页面。</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var state = {
+        lang: "zh",
+        doc: "privacy"
+      };
+
+      function readInitialState() {
+        var params = new URLSearchParams(window.location.search);
+        var lang = params.get("lang");
+        var hash = window.location.hash.replace("#", "");
+
+        if (lang === "en" || hash === "en") {
+          state.lang = "en";
+        }
+
+        if (hash === "agreement" || hash === "user-agreement") {
+          state.doc = "agreement";
+        }
+      }
+
+      function applyState() {
+        document.body.dataset.lang = state.lang;
+        document.body.dataset.doc = state.doc;
+        document.documentElement.lang = state.lang === "zh" ? "zh-CN" : "en";
+
+        document.querySelectorAll("[data-i18n-zh][data-i18n-en]").forEach(function (node) {
+          node.textContent = node.dataset[state.lang === "zh" ? "i18nZh" : "i18nEn"];
+        });
+
+        document.querySelectorAll("[data-lang-button]").forEach(function (button) {
+          button.setAttribute("aria-pressed", String(button.dataset.langButton === state.lang));
+        });
+
+        document.querySelectorAll("[data-doc-button]").forEach(function (button) {
+          button.setAttribute("aria-pressed", String(button.dataset.docButton === state.doc));
+        });
+
+        document.querySelectorAll(".doc").forEach(function (node) {
+          node.classList.toggle("active", node.id === state.doc + "-" + state.lang);
+        });
+      }
+
+      readInitialState();
+      applyState();
+
+      document.querySelectorAll("[data-lang-button]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          state.lang = button.dataset.langButton;
+          applyState();
+        });
+      });
+
+      document.querySelectorAll("[data-doc-button]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          state.doc = button.dataset.docButton;
+          history.replaceState(null, "", state.doc === "privacy" ? window.location.pathname : "#" + state.doc);
+          applyState();
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
